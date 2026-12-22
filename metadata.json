@@ -1,0 +1,6 @@
+{
+  "name": "Centro de Comando IR & Tabletop — Infraestrutura Crítica",
+  "description": "Plano de Resposta a Incidentes, Playbooks, Matriz de Comunicação ANPD/LGPD e Exercício Tabletop de Ransomware para Ambiente Corporativo com Infraestrutura Crítica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
